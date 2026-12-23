@@ -6,7 +6,7 @@ Along the way I wrote CGI programs, worked escalations in a national network ope
 
 These days I work mostly on backend systems, integrations and DevOps.
 
-## Tools I reach for
+## Tools I reach for most often
 
 Go · PHP · JavaScript · MySQL · Linux · Docker · AWS · Terraform · GitHub Actions
 
